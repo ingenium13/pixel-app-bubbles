@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuickBubble</string>
+    <string name="xposed_description">Triggers native Android App Bubbles from any recent app via floating picker, QS tile, or Tasker broadcast (libxposed API 102 with live hot reload).</string>
+    <string name="picker_title">Bubble Recent App</string>
+    <string name="settings_title">QuickBubble Settings</string>
+    <string name="tile_label">Bubble Recent</string>
+    <string name="shortcut_label">Bubble App</string>
+    <string name="shortcut_long_label">Bubble Recent App</string>
+    <string name="shortcut_settings_short">Settings</string>
+    <string name="shortcut_settings_long">QuickBubble Settings &amp; Diagnostics</string>
+    <string name="most_recent_subtitle">Current • %1$s</string>
+    <string name="profile_badge_format">Profile %1$d</string>
+    <string name="source_systemui">SystemUI</string>
+    <string name="source_root">Root</string>
+    <string name="source_inactive">Inactive</string>
+    <string name="empty_recents">No recent apps available.</string>
+    <string name="bubble_failed_generic">Could not create app bubble. Check QuickBubble Settings.</string>
+    <string name="status_checking">Checking SystemUI Hook…</string>
+    <string name="status_checking_detail">Pinging BubbleController inside com.android.systemui</string>
+    <string name="status_active">LSPosed Hook Active</string>
+    <string name="status_active_detail_v2">Android %1$s (API %2$d) • %3$s</string>
+    <string name="status_inactive">LSPosed Hook Not Active</string>
+    <string name="status_inactive_detail">Enable QuickBubble in LSPosed Manager (API 102+) and reboot once. Future updates hot-reload automatically.</string>
+    <string name="btn_hot_reload">Hot Reload SystemUI Hook</string>
+    <string name="hot_reloading">Hot Reloading…</string>
+    <string name="pin_not_supported">Your launcher does not support pinned shortcuts.</string>
+    <string name="copied_toast">Copied %1$s</string>
+    <string name="cd_settings">Open QuickBubble Settings</string>
+</resources>
