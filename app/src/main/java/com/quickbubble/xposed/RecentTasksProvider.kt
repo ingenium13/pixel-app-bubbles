@@ -1,5 +1,6 @@
 package com.quickbubble.xposed
 
+import android.annotation.SuppressLint
 import android.app.ActivityManager
 import android.content.ComponentName
 import android.content.Context
@@ -14,6 +15,7 @@ import com.quickbubble.common.RecentAppItem
  * Queries Android's ActivityTaskManager from inside the privileged SystemUI process to return
  * the exact list of apps shown in Android's multitasking / Recents view, in most-recent-first order.
  */
+@SuppressLint("BlockedPrivateApi", "PrivateApi", "DiscouragedPrivateApi")
 object RecentTasksProvider {
 
     private const val RECENT_IGNORE_UNAVAILABLE = 0x0002
