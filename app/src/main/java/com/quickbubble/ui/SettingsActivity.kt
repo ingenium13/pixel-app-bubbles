@@ -3,6 +3,7 @@ package com.quickbubble.ui
 import android.content.ClipData
 import android.content.ClipboardManager
 import android.content.Intent
+import android.net.Uri
 import android.os.Bundle
 import android.view.View
 import android.widget.Button
@@ -115,6 +116,22 @@ class SettingsActivity : AppCompatActivity() {
                 Target: Broadcast Receiver
             """.trimIndent()
             copyToClipboard("Tasker Send Intent", taskerSnippet)
+        }
+
+        val versionName = try {
+            packageManager.getPackageInfo(packageName, 0).versionName ?: "2.0.0"
+        } catch (_: Throwable) {
+            "2.0.0"
+        }
+        findViewById<TextView>(R.id.about_version_author).text =
+            getString(R.string.about_version_author, versionName)
+
+        findViewById<Button>(R.id.btn_open_github).setOnClickListener {
+            try {
+                startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(getString(R.string.about_github_url))))
+            } catch (_: Throwable) {
+                copyToClipboard("GitHub URL", getString(R.string.about_github_url))
+            }
         }
 
         XposedServiceBridge.addListener(serviceListener)

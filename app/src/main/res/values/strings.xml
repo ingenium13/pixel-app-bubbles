@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">QuickBubble</string>
-    <string name="xposed_description">Triggers native Android App Bubbles from any recent app via floating picker, QS tile, or Tasker broadcast (libxposed API 102 with live hot reload).</string>
+    <string name="xposed_description">Triggers native Android App Bubbles from any recent app via floating picker, QS tile, or Tasker broadcast (libxposed API 102 with live hot reload). By ingenium13.</string>
     <string name="picker_title">Bubble Recent App</string>
     <string name="settings_title">QuickBubble Settings</string>
     <string name="tile_label">Bubble Recent</string>
@@ -27,4 +27,9 @@
     <string name="pin_not_supported">Your launcher does not support pinned shortcuts.</string>
     <string name="copied_toast">Copied %1$s</string>
     <string name="cd_settings">Open QuickBubble Settings</string>
+    <string name="about_title">About QuickBubble</string>
+    <string name="about_version_author">Version %1$s • Created by ingenium13</string>
+    <string name="about_license">Open source under the MIT License (Copyright © 2026 ingenium13).</string>
+    <string name="about_github_button">GitHub (@ingenium13)</string>
+    <string name="about_github_url">https://github.com/ingenium13</string>
 </resources>

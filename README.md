@@ -74,3 +74,12 @@ Example via root shell:
 ```sh
 su -c 'am broadcast -a com.quickbubble.action.BUBBLE_APP -p com.android.systemui --es package com.android.chrome'
 ```
+
+---
+
+## Author & License
+
+Created by **[ingenium13](https://github.com/ingenium13)**.
+
+Licensed under the [MIT License](LICENSE) — forks and redistributions must retain the copyright and license notice.
+
