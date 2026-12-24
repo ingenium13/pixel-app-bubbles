@@ -13,6 +13,7 @@ local.properties
 *.iml
 .DS_Store
 
-# Signing keys
+# Signing keys & credentials (NEVER commit!)
 *.jks
 *.keystore
+keystore.properties
