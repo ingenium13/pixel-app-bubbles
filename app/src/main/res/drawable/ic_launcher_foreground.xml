@@ -4,13 +4,59 @@
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
+
+    <!-- Soft drop shadow under floating app window -->
+    <path
+        android:fillColor="#2A07245C"
+        android:pathData="M36,42.5h23a8,8 0,0 1,8 8v20a8,8 0,0 1,-8 8h-23a8,8 0,0 1,-8 -8v-20a8,8 0,0 1,8 -8z" />
+
+    <!-- Floating rounded app window -->
     <path
         android:fillColor="#FFFFFFFF"
-        android:pathData="M54,28C39.64,28 28,38.3 28,51c0,6.8 3.35,12.9 8.7,17.1L33.5,79.5l12.6,-5.05C48.55,75.15 51.2,75.5 54,75.5c14.36,0 26,-10.3 26,-23S68.36,28 54,28z" />
+        android:pathData="M36,41h23a8,8 0,0 1,8 8v20a8,8 0,0 1,-8 8h-23a8,8 0,0 1,-8 -8v-20a8,8 0,0 1,8 -8z" />
+
+    <!-- App window top bar (soft blue tint) -->
     <path
-        android:fillColor="#1A73E8"
-        android:pathData="M45,51m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+        android:fillColor="#E3EEFF"
+        android:pathData="M36,41h23a8,8 0,0 1,8 8v2h-39v-2a8,8 0,0 1,8 -8z" />
+
+    <!-- Android floating-window drag handle pill in top bar -->
     <path
-        android:fillColor="#1A73E8"
-        android:pathData="M63,51m-4,0a4,4 0,1 1,8 0a4,4 0,1 1,-8 0" />
+        android:fillColor="#8CB4F8"
+        android:pathData="M42.5,44.75h9a1.25,1.25 0,0 1,0 2.5h-9a1.25,1.25 0,0 1,0 -2.5z" />
+
+    <!-- Minimal app UI content blocks inside the window -->
+    <path
+        android:fillColor="#C5DCFF"
+        android:pathData="M35,55.5h25a2.5,2.5 0,0 1,2.5 2.5v3.5a2.5,2.5 0,0 1,-2.5 2.5h-25a2.5,2.5 0,0 1,-2.5 -2.5v-3.5a2.5,2.5 0,0 1,2.5 -2.5z" />
+    <path
+        android:fillColor="#DCEAFF"
+        android:pathData="M34.5,67.5h15a2,2 0,0 1,0 4h-15a2,2 0,0 1,0 -4z" />
+
+    <!-- Subtle cutout ring separating the floating bubble from the window corner -->
+    <path
+        android:fillColor="#1F69EA"
+        android:pathData="M65.5,40.5m-14.3,0a14.3,14.3 0,1 1,28.6 0a14.3,14.3 0,1 1,-28.6 0" />
+
+    <!-- Expanding ripple arc radiating outward from the bubble -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M68.93,24.36A16.5,16.5 0,0 1,81.64 37.07"
+        android:strokeColor="#B8FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.8" />
+
+    <!-- Floating Bubble orb (vibrant cyan accent) -->
+    <path
+        android:fillColor="#00B4FF"
+        android:pathData="M65.5,40.5m-11.5,0a11.5,11.5 0,1 1,23 0a11.5,11.5 0,1 1,-23 0" />
+
+    <!-- Crisp diagonal expand arrow pointing down-left from the bubble into the app window -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M69.5,36.5L61.5,44.5M67,44.5h-5.5v-5.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.7" />
 </vector>

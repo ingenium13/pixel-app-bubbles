@@ -4,13 +4,34 @@
     android:height="24dp"
     android:viewportWidth="24"
     android:viewportHeight="24">
+
+    <!-- Floating app window outline with clean cutout at upper-right -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M10.5,8.2H5.6a2.4,2.4 0,0 0,-2.4 2.4v7.4a2.4,2.4 0,0 0,2.4 2.4h8.2a2.4,2.4 0,0 0,2.4 -2.4v-4.2"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="1.8" />
+
+    <!-- Window handle & content lines -->
     <path
         android:fillColor="#FFFFFFFF"
-        android:pathData="M12,3C7.03,3 3,6.58 3,11c0,2.39 1.19,4.53 3.08,6L5,21l4.41,-1.76C10.23,19.41 11.1,19.5 12,19.5c4.97,0 9,-3.58 9,-8.5S16.97,3 12,3zM12,17.5c-0.78,0 -1.55,-0.1 -2.28,-0.28l-0.46,-0.12 -1.96,0.78 0.48,-1.78 -0.34,-0.32C5.88,14.37 5,12.75 5,11c0,-3.31 3.13,-6 7,-6s7,2.69 7,6 -3.13,6.5 -7,6.5z" />
+        android:pathData="M6.3,11.6h4.2a0.8,0.8 0,0 1,0 1.6h-4.2a0.8,0.8 0,0 1,0 -1.6z" />
     <path
         android:fillColor="#FFFFFFFF"
-        android:pathData="M9.5,11m-1.25,0a1.25,1.25 0,1 1,2.5 0a1.25,1.25 0,1 1,-2.5 0" />
+        android:pathData="M6.3,15.3h6.6a0.85,0.85 0,0 1,0 1.7h-6.6a0.85,0.85 0,0 1,0 -1.7z" />
+
+    <!-- Floating Bubble orb at upper-right -->
     <path
         android:fillColor="#FFFFFFFF"
-        android:pathData="M14.5,11m-1.25,0a1.25,1.25 0,1 1,2.5 0a1.25,1.25 0,1 1,-2.5 0" />
+        android:pathData="M16.2,7.8m-3.6,0a3.6,3.6 0,1 1,7.2 0a3.6,3.6 0,1 1,-7.2 0" />
+
+    <!-- Expanding ripple arc radiating outward -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M17.8,1.81A6.2,6.2 0,0 1,22.19 6.20"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="1.6" />
 </vector>

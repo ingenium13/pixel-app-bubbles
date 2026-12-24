@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Floating app window outline with clean cutout for the upper-right bubble -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M49.5,41H36a8,8 0,0 0,-8 8v20a8,8 0,0 0,8 8h23a8,8 0,0 0,8 -8V56.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.4" />
+
+    <!-- Window top drag-handle pill -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M37,47.5h12a2,2 0,0 1,0 4h-12a2,2 0,0 1,0 -4z" />
+
+    <!-- Subtle app content bar inside the window -->
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M37,59h20a2.2,2.2 0,0 1,0 4.4h-20a2.2,2.2 0,0 1,0 -4.4z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M37,67.2h11.5a2,2 0,0 1,0 4h-11.5a2,2 0,0 1,0 -4z" />
+
+    <!-- Floating Bubble ring at upper-right -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M65.5,40.5m-10.5,0a10.5,10.5 0,1 1,21 0a10.5,10.5 0,1 1,-21 0"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="4.0" />
+
+    <!-- Diagonal expand arrow pointing down-left from the bubble into the app window -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M68.8,37.2L62.2,43.8M66.8,43.8h-4.6v-4.6"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.8" />
+
+    <!-- Expanding ripple arc radiating outward -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M68.93,24.36A16.5,16.5 0,0 1,81.64 37.07"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round"
+        android:strokeWidth="3.4" />
+</vector>
