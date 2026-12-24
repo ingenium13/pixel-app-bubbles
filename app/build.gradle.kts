@@ -12,8 +12,8 @@ android {
         applicationId = "com.quickbubble"
         minSdk = 33
         targetSdk = 37
-        versionCode = 2
-        versionName = "2.0.0"
+        versionCode = (project.findProperty("appVersionCode") as String?)?.toIntOrNull() ?: 20000
+        versionName = (project.findProperty("appVersionName") as String?)?.takeIf { it.isNotBlank() } ?: "2.0.0"
     }
 
     signingConfigs {
